@@ -1,0 +1,24 @@
+{
+  "source": "/Users/fazilp/SwiftUI-Project/RealTimeStockTracker/real-time-stock-tracker-ios/RealTimeStockTracker/RealTimeStockTracker/Views/StockDetailView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "About",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 39
+        }
+      },
+      {
+        "comment": "",
+        "key": "Real-time market data for %@. Price and change values update live via WebSocket connection.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 42
+        }
+      }
+    ]
+  },
+  "version": 1
+}
