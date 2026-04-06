@@ -20,7 +20,6 @@ RealTimeStockTracker/
 │   └── Stock.swift                   # Stock data model
 ├── ViewModels/
 │   ├── StockListViewModel.swift      # Main list business logic
-│   └── StockDetailViewModel.swift    # Detail screen logic
 ├── Views/
 │   ├── StockListView.swift           # Main market screen
 │   ├── StockDetailView.swift         # Symbol detail screen
