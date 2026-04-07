@@ -22,11 +22,12 @@ final class StockListViewModel: ObservableObject {
 
     @Published var stocks: [Stock] = []
     @Published var isConnected = false
+    @Published private(set) var sortOption: SortOption = .price
 
     private let webSocketManager = WebSocketManager()
     private var timer: Timer?
 
-    enum SortOption {
+    enum SortOption: Hashable {
         case price
         case change
     }
@@ -35,11 +36,13 @@ final class StockListViewModel: ObservableObject {
 
     init() {
         stocks = Self.symbols.map { symbol in
-            Stock(symbol: symbol, price: 0.0, change: 0.0)
+            Stock(symbol: symbol, price: Double.random(in: 100...500), change: 0.0)
         }
+        sort(by: .price)
     }
 
     func startFeed() {
+        guard !isConnected else { return }
         webSocketManager.onMessageReceived = { [weak self] text in
             Task { @MainActor [weak self] in
                 self?.parseMessage(text)
@@ -58,6 +61,7 @@ final class StockListViewModel: ObservableObject {
     }
 
     func sort(by option: SortOption) {
+        sortOption = option
         switch option {
         case .price:
             stocks.sort { $0.price > $1.price }
@@ -80,13 +84,20 @@ final class StockListViewModel: ObservableObject {
 
     private func sendRandomUpdates() {
         let symbol = Self.symbols.randomElement()!
-        let price = generateRandomPrice()
+        let price = generateNextPrice(for: symbol)
         let message = "\(symbol):\(price)"
         webSocketManager.send(message: message)
     }
 
-    private func generateRandomPrice() -> Double {
-        Double.random(in: 100...500)
+    private func generateNextPrice(for symbol: String) -> Double {
+        guard let current = stocks.first(where: { $0.symbol == symbol })?.price, current > 0 else {
+            return Double.random(in: 100...500)
+        }
+
+        // Keep demo feed movement realistic: +/-5% per tick.
+        let deltaPercent = Double.random(in: -5...5)
+        let next = current * (1 + (deltaPercent / 100))
+        return max(next, 1)
     }
 
     // MARK: - Receive & Parse
@@ -107,6 +118,10 @@ final class StockListViewModel: ObservableObject {
 
         let oldPrice = stocks[index].price
         stocks[index].price = price
-        stocks[index].change = oldPrice > 0 ? price - oldPrice : 0
+        let percentChange = oldPrice > 0 ? ((price - oldPrice) / oldPrice) * 100 : 0
+        stocks[index].change = min(max(percentChange, -5), 5)
+
+        // Re-apply active sort so order updates live as feed arrives.
+        sort(by: sortOption)
     }
 }

@@ -1,21 +1,37 @@
 {
-  "source": "/Users/fazilp/SwiftUI-Project/RealTimeStockTracker/real-time-stock-tracker-ios/RealTimeStockTracker/RealTimeStockTracker/Views/StockDetailView.swift",
+  "source": "/Users/fazilp/SwiftUI-Project/RealTimeStockTracker/real-time-stock-tracker-ios/new project- final/Untitled/RealTimeStockTracker/RealTimeStockTracker/Views/StockDetailView.swift",
   "tables": {
     "Localizable": [
+      {
+        "comment": "",
+        "key": "CONNECTED",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 29
+        }
+      },
+      {
+        "comment": "",
+        "key": "DISCONNECTED",
+        "location": {
+          "startingColumn": 58,
+          "startingLine": 29
+        }
+      },
       {
         "comment": "",
         "key": "About",
         "location": {
           "startingColumn": 26,
-          "startingLine": 39
+          "startingLine": 90
         }
       },
       {
         "comment": "",
-        "key": "Real-time market data for %@. Price and change values update live via WebSocket connection.",
+        "key": "Real-time market data for %@. Price and change update live when the feed is running.",
         "location": {
           "startingColumn": 26,
-          "startingLine": 42
+          "startingLine": 94
         }
       }
     ]

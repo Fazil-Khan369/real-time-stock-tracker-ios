@@ -1,0 +1,40 @@
+{
+  "source": "/Users/fazilp/SwiftUI-Project/RealTimeStockTracker/real-time-stock-tracker-ios/RealTimeStockTracker/RealTimeStockTracker/Views/StockDetailView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "CONNECTED",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "DISCONNECTED",
+        "location": {
+          "startingColumn": 58,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "About",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 88
+        }
+      },
+      {
+        "comment": "",
+        "key": "Real-time market data for %@. Price and change update live when the feed is running.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 92
+        }
+      }
+    ]
+  },
+  "version": 1
+}

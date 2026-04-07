@@ -1,69 +1,125 @@
 {
-  "source": "/Users/fazilp/SwiftUI-Project/RealTimeStockTracker/real-time-stock-tracker-ios/RealTimeStockTracker/RealTimeStockTracker/Views/StockListView.swift",
+  "source": "/Users/fazilp/SwiftUI-Project/RealTimeStockTracker/real-time-stock-tracker-ios/new project- final/Untitled/RealTimeStockTracker/RealTimeStockTracker/Views/StockListView.swift",
   "tables": {
     "Localizable": [
       {
         "comment": "",
-        "key": "StockPulse",
+        "key": "Filter",
         "location": {
-          "startingColumn": 30,
-          "startingLine": 44
+          "startingColumn": 16,
+          "startingLine": 51
         }
       },
       {
         "comment": "",
-        "key": "Connected",
+        "key": "OK",
         "location": {
-          "startingColumn": 50,
-          "startingLine": 20
+          "startingColumn": 20,
+          "startingLine": 52
         }
       },
       {
         "comment": "",
-        "key": "Disconnected",
+        "key": "Filtering will be available in a future update.",
         "location": {
-          "startingColumn": 64,
-          "startingLine": 20
+          "startingColumn": 18,
+          "startingLine": 54
         }
       },
       {
         "comment": "",
-        "key": "Stop",
+        "key": "Market Architect",
         "location": {
-          "startingColumn": 52,
-          "startingLine": 26
+          "startingColumn": 22,
+          "startingLine": 94
         }
       },
       {
         "comment": "",
-        "key": "Start",
-        "location": {
-          "startingColumn": 61,
-          "startingLine": 26
-        }
-      },
-      {
-        "comment": "",
-        "key": "Sort",
+        "key": "JD",
         "location": {
           "startingColumn": 26,
-          "startingLine": 47
+          "startingLine": 89
         }
       },
       {
         "comment": "",
-        "key": "By Price",
+        "key": "CONNECTED",
         "location": {
-          "startingColumn": 32,
-          "startingLine": 48
+          "startingColumn": 50,
+          "startingLine": 107
         }
       },
       {
         "comment": "",
-        "key": "By Change",
+        "key": "OFFLINE",
         "location": {
-          "startingColumn": 32,
-          "startingLine": 51
+          "startingColumn": 64,
+          "startingLine": 107
+        }
+      },
+      {
+        "comment": "",
+        "key": "REAL-TIME FEED",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 150
+        }
+      },
+      {
+        "comment": "",
+        "key": "Market Overview",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 155
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stop Feed",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 170
+        }
+      },
+      {
+        "comment": "",
+        "key": "Start Feed",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 193
+        }
+      },
+      {
+        "comment": "",
+        "key": "Filter",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 224
+        }
+      },
+      {
+        "comment": "",
+        "key": "MARKET CONSTITUENTS",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 296
+        }
+      },
+      {
+        "comment": "",
+        "key": "VIEWING %lld OF 5,400 SYMBOLS",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 311
+        }
+      },
+      {
+        "comment": "",
+        "key": "Load More Symbols",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 320
         }
       }
     ]
